@@ -60,6 +60,7 @@
       <ul class="nav-links">
         <li><a href="#taskboard">Task Board</a></li>
         <li><a href="#agents">Agents</a></li>
+        <li><a href="#intake">Customer Issues</a></li>
         <li><a href="blog/en.html">Blog</a></li>
         <li><a href="#features">Features</a></li>
         <li><a href="#architecture">Architecture</a></li>
@@ -322,6 +323,58 @@
     </div>
   </section>
 
+  <!-- 客戶回報（問題收集） -->
+  <section id="intake" class="section intake">
+    <div class="container">
+      <div class="tb-lead">
+        <div class="tb-eyebrow">Customer issues, handled automatically</div>
+        <h2 class="tb-title">A customer message in, <span class="gradient-text">AI does the legwork, you approve the reply</span></h2>
+        <p class="tb-claim">
+          A customer reports a problem on LINE or by email — and it interrupts whatever you were doing.<br />
+          <strong>Issue Intake collects those messages automatically. The AI looks things up, judges, even changes code, and drafts a reply; you review it before anything goes back to the customer.</strong>
+        </p>
+      </div>
+
+      <div class="ac-roles">
+        <div class="ac-role" style="--c:#93c5fd">
+          <div class="ac-role-who">Many channels</div>
+          <h3>① Receive</h3>
+          <p>LINE (groups too), Email, Telegram and web forms all land in one issue list. Each channel can be set to diagnose-only or allowed to change files. Email is read-only; your mail is never touched.</p>
+        </div>
+        <div class="ac-role" style="--c:#fde68a">
+          <div class="ac-role-who">Automatic</div>
+          <h3>② Handle</h3>
+          <p>The AI reads the reference folders you set before answering. Code-change issues can go to the Task Board or Agent Collaboration, or the server handles them itself with Claude Code on an isolated branch.</p>
+        </div>
+        <div class="ac-role" style="--c:#86efac">
+          <div class="ac-role-who">Human in the loop</div>
+          <h3>③ Draft &amp; reply</h3>
+          <p>The result becomes a reply draft. You review and edit it, then it goes back over the original channel (LINE, Email…). Code-change issues come with a verification report.</p>
+        </div>
+        <div class="ac-role" style="--c:#5eead4">
+          <div class="ac-role-who">Conservative by default</div>
+          <h3>④ Safety</h3>
+          <p>External customers' issues are diagnose-only by default. Anything that changes files needs an admin to click “Approve &amp; merge” — it never merges automatically.</p>
+        </div>
+      </div>
+
+      <div class="tb-extras">
+        <div class="tb-extra">
+          <h4>One list for the team</h4>
+          <p>Self-host aiterm-intake-server and everyone's AITerm sees the same issues and statuses. Members can claim one with “Handle it”, or let the server handle it.</p>
+        </div>
+        <div class="tb-extra">
+          <h4>Runs on a subscription</h4>
+          <p>The server's AI can sign in with a Claude, ChatGPT or Gemini subscription — no separate API key needed. API keys and local models work too.</p>
+        </div>
+        <div class="tb-extra">
+          <h4>Autostart</h4>
+          <p>The server ships a setup wizard: initialize, create the admin, start, and register autostart in one click (verified on macOS). Projects, members and Telegram chats are managed from AITerm.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FEATURES -->
   <section id="features" class="section features">
     <div class="container">
@@ -367,7 +420,7 @@
         <div class="feature-card">
           <div class="feature-icon">&#128236;</div>
           <h3>Issue Intake</h3>
-          <p>Let people outside send problems into AITerm by Email, Telegram, LINE (groups too) or a web form. The AI in your terminal answers, with optional reference folders; code-change requests can go straight to the Task Board or Agent Collaboration, and external customers' issues are diagnose-only by default.</p>
+          <p>Let people outside send problems into AITerm by Email, Telegram, LINE (groups too) or a web form. The AI in your terminal answers, with optional reference folders; code-change requests can go straight to the Task Board or Agent Collaboration, and external customers' issues are diagnose-only by default. <a href="#intake">See more &#8594;</a></p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">&#128101;</div>

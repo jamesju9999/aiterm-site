@@ -941,3 +941,7 @@ code {
 
   .section { padding: 64px 0; }
 }
+
+/* ── 客戶回報（問題收集） ── */
+.intake { background: var(--bg-card); }
+.intake .ac-role { background: var(--bg); }

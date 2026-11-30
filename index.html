@@ -60,6 +60,7 @@
       <ul class="nav-links">
         <li><a href="#taskboard">工作看板</a></li>
         <li><a href="#agents">Agent 協作</a></li>
+        <li><a href="#intake">客戶回報</a></li>
         <li><a href="blog/index.html">文章</a></li>
         <li><a href="#features">功能</a></li>
         <li><a href="#architecture">架構</a></li>
@@ -322,6 +323,58 @@
     </div>
   </section>
 
+  <!-- 客戶回報（問題收集） -->
+  <section id="intake" class="section intake">
+    <div class="container">
+      <div class="tb-lead">
+        <div class="tb-eyebrow">客戶回報自動處理</div>
+        <h2 class="tb-title">客戶一則訊息，<span class="gradient-text">AI 先處理，你確認再回</span></h2>
+        <p class="tb-claim">
+          客戶用 LINE 或 Email 回報問題，常常是一則訊息打斷你的手上工作。<br />
+          <strong>問題收集把客戶的訊息自動收進來，由 AI 查資料、判斷、改程式，產出回覆草稿；你看過、確認，才回給客戶。</strong>
+        </p>
+      </div>
+
+      <div class="ac-roles">
+        <div class="ac-role" style="--c:#93c5fd">
+          <div class="ac-role-who">多種管道</div>
+          <h3>① 接收</h3>
+          <p>LINE（含群組）、Email、Telegram、網頁表單都能收，進同一份問題清單。每個管道可各自設定「只診斷」或「可改檔案」。Email 只讀、不會動你的信件。</p>
+        </div>
+        <div class="ac-role" style="--c:#fde68a">
+          <div class="ac-role-who">自動</div>
+          <h3>② 處理</h3>
+          <p>AI 先讀你指定的參考資料夾再回答；要改程式的問題，可交給工作看板或 Agent 協作，或由 server 自己用 Claude Code 處理，在隔離的分支裡改。</p>
+        </div>
+        <div class="ac-role" style="--c:#86efac">
+          <div class="ac-role-who">人把關</div>
+          <h3>③ 草稿與回覆</h3>
+          <p>結果變成回覆草稿，你看過、修改後才用原本的管道（LINE、Email…）回給客戶。要改程式的題目會附上驗證報告。</p>
+        </div>
+        <div class="ac-role" style="--c:#5eead4">
+          <div class="ac-role-who">預設保守</div>
+          <h3>④ 安全邊界</h3>
+          <p>外部客戶的題目預設只診斷、不改檔案；改檔案的題目要管理員按「核准並合併」才合併，永不自動合併。</p>
+        </div>
+      </div>
+
+      <div class="tb-extras">
+        <div class="tb-extra">
+          <h4>團隊共用一份清單</h4>
+          <p>自架 aiterm-intake-server，團隊每個人的 AITerm 連上來看同一份問題與處理狀態；成員可「我來處理」領題，也可由 server 自動處理。</p>
+        </div>
+        <div class="tb-extra">
+          <h4>AI 用訂閱帳號就能跑</h4>
+          <p>server 的 AI 可用 Claude、ChatGPT、Gemini 訂閱登入，不必另備 API 金鑰；也可用一般 API 金鑰或本地模型。</p>
+        </div>
+        <div class="tb-extra">
+          <h4>開機自動執行</h4>
+          <p>Server 附管理精靈：初始化、建立管理員、啟動，一鍵註冊開機自動執行（macOS 已實機驗證）。專案、成員、Telegram 聊天室可直接在 AITerm 管理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FEATURES -->
   <section id="features" class="section features">
     <div class="container">
@@ -367,7 +420,7 @@
         <div class="feature-card">
           <div class="feature-icon">&#128236;</div>
           <h3>問題收集</h3>
-          <p>讓外面的人把問題送進 AITerm：Email、Telegram、LINE（含群組）或網頁表單，由終端機裡的 AI 回答，可指定參考資料夾；要改程式的問題可直接交給工作看板或 Agent 協作，外部客戶的題目預設只診斷、不改檔案。</p>
+          <p>讓外面的人把問題送進 AITerm：Email、Telegram、LINE（含群組）或網頁表單，由終端機裡的 AI 回答，可指定參考資料夾；要改程式的問題可直接交給工作看板或 Agent 協作，外部客戶的題目預設只診斷、不改檔案。 <a href="#intake">看詳細 &#8594;</a></p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">&#128101;</div>
